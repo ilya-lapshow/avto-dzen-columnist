@@ -1,7 +1,7 @@
 {
   "id": "AS45-20646A492D0EFA0D1EE1",
   "holder": "AutoStudio.io",
-  "edition": "AS-1.0",
+  "edition": "AS-Free-1.0",
   "product": "AutoStudio.io · Обозреватель Дзена",
   "agent": "avto-dzen-columnist",
   "version": "2026.12.15.2",
@@ -10,6 +10,11 @@
   "transfer": false,
   "redistribution": false,
   "sublicensing": false,
-  "licensee": "individual-order",
-  "terms_sha256": "2b4f29c9116b3f3dcd790ee594a004dcbed99c3c1da605032211abf8078a5a0c"
+  "licensee": "public",
+  "terms_sha256": "07f7fb3e2d5b63624433035066917c3f93bdc527108d964796f21a35d1f55a7b",
+  "personal_use": true,
+  "business_use": true,
+  "fee_required": false,
+  "attribution": true,
+  "resale": false
 }
